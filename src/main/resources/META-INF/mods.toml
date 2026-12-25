@@ -1,0 +1,8 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="All rights reserved"
+[[mods]]
+modId="fsangdoomsday"
+version="0.2.1"
+displayName="FSang Doomsday [Addon]"
+description="Addon não oficial para o FSang18's Heropack (protótipo)."
